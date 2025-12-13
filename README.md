@@ -111,7 +111,7 @@ LLM-Analysis-TDS-Project-2/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/23f3002766/tds-geniesolver.git
+git clone (https://github.com/sid0229/tds-p2.git)
 cd LLM-Analysis-TDS-Project-2
 ```
 
@@ -388,4 +388,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 **Course**: Tools in Data Science (TDS)
 **Institution**: IIT Madras
 
-For questions or issues, please open an issue on the [GitHub repository](https://github.com/23f3002766/tds-geniesolver).
+For questions or issues, please open an issue on the [GitHub repository](https://github.com/sid0229/tds-p2).
